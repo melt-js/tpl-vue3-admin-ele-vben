@@ -1,0 +1,1 @@
+import{On as e,k as o,mt as r,v as t}from"./runtime-core.esm-bundler-4CjsxWoI.js";import{d as n}from"./libTypes-B7OUBKsd.js";import{m as a}from"./loadApp-DUUA2q56.js";var _=o({name:"QrCodeLogin",__name:"qrcode-login",setup(i){return(p,l)=>(r(),t(e(n),{"login-path":e(a)},null,8,["login-path"]))}}),s=_;export{s as default};
